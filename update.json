@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "notes": "مشغّل أصلي ExoPlayer على أندرويد والشاشة (فك عتادي، HLS/TS/MP4/MKV)، واجهة أخف وأسرع وحديثة، إصلاح تعليق التقديم على ويندوز، اختيار الجودة أثناء التشغيل، وخطوة تقديم قابلة للتخصيص مع زر 30 ثانية.",
+  "version": "1.6.0",
+  "notes": "1.6.0: مشغل mpv أصلي على ويندوز — تقديم وترجيع فوري وMKV. ملاحظة ويندوز: ثبّت ZIP الجديد مرة واحدة.",
   "packages": {
     "web": {
-      "url": "web-bundle-1.5.0.json",
-      "sha256": "72497324f164f0a7777b49fd062966874ec4f08766003c6a646d1621d29318c5",
-      "size": 117768
+      "url": "web-bundle-1.6.0.json",
+      "sha256": "b47588cd7756426a86291d18e8291d39c9f3fd2a6efe22c9d6772164d449ade1",
+      "size": 123412
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -23,8 +23,8 @@
         "Farah-IPTV-Android.apk.b64.part10",
         "Farah-IPTV-Android.apk.b64.part11"
       ],
-      "sha256": "bf50e72774c92c27147be60eee5cf187cd4df9bdabb1fdcbcb2845789c339bbc",
-      "size": 7449284
+      "sha256": "7266d84e98d8657b8a425c3c1c66c9266539d714c79ae982019f91a54786c797",
+      "size": 7449805
     }
   }
 }
