@@ -1,0 +1,16 @@
+{
+  "version": "1.4.1",
+  "notes": "تفعيل استضافة التحديثات على GitHub: التحديثات القادمة تصلك داخل التطبيق بدون تنزيل وفك ضغط.",
+  "packages": {
+    "web": {
+      "url": "web-bundle-1.4.1.json",
+      "sha256": "cf521df5555b24f8a4107ce1e940328b5c9f1ba643d05f91d814b780cfa4b9f8",
+      "size": 88586
+    },
+    "android": {
+      "url": "https://github.com/i3t5i/farah-iptv-updates/releases/latest/download/Farah-IPTV-Android.apk",
+      "sha256": "98daf6c8ec35ca6e91c417ee06b955fdfb57698d3251393939e9a56426ff328b",
+      "size": 4015151
+    }
+  }
+}
