@@ -1,11 +1,11 @@
 {
-  "version": "1.7.1",
-  "notes": "1.7.1: إصلاح الشاشة السوداء على ويندوز — يوصلك من داخل التطبيق (حدود قبل التشغيل + فك ترميز آمن + زر إصلاح الصورة)، ونسخة ZIP فيها الإصلاح الكامل مع رجوع تلقائي آمن إذا ما ظهرت صورة.",
+  "version": "1.8.0",
+  "notes": "1.8.0: مشغل VLC مضمن داخل التطبيق على ويندوز بدل mpv — صورة ظاهرة داخل النافذة، تقديم فوري، أسهم وحلقات وعدّاد كما هي. ويندوز يحتاج تثبيت ZIP مرة واحدة.",
   "packages": {
     "web": {
-      "url": "web-bundle-1.7.1.json",
-      "sha256": "e3719cede4ad29831ae22b93f2a2ffbfbeb036e21af72fe7176cd582c4668d53",
-      "size": 151957
+      "url": "web-bundle-1.8.0.json",
+      "sha256": "57ce5edf1f799d2e79ae3b624ec1bc288b0c55e1f89854523f8040248880cf96",
+      "size": 151026
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -23,8 +23,8 @@
         "Farah-IPTV-Android.apk.b64.part10",
         "Farah-IPTV-Android.apk.b64.part11"
       ],
-      "sha256": "2f0d6eb5f65a9d892e0d0800b505bb16f6a05c2d65e5c72e9a28c7d5f69ef5a7",
-      "size": 7462147
+      "sha256": "69b2a8bbefad18d3a9d43ea0b067cdf3f729c6419783c2d0b7f450f2049ae26e",
+      "size": 7462134
     }
   }
 }
