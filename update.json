@@ -1,11 +1,11 @@
 {
-  "version": "1.9.0",
-  "notes": "1.9.0: مشغّل ffmpeg جديد داخل التطبيق بدل VLC — MKV/HEVC بصورة داخل النافذة، تقديم فوري، ورجوع تلقائي خلال ثوانٍ إذا ما بدأ. ويندوز يحتاج تثبيت ZIP مرة واحدة.",
+  "version": "1.10.0",
+  "notes": "رجعنا مشغّل mpv الأصلي بنافذته المستقلة على ويندوز — MKV وتقديم فوري وأسهم وحلقة تالية وعدّاد. ويندوز يحتاج تثبيت ZIP مرة واحدة.",
   "packages": {
     "web": {
-      "url": "web-bundle-1.9.0.json",
-      "sha256": "515279c2f48b3653056cdb4694fcf9d9c652b9998fb29b80f2e1035fe1d9b986",
-      "size": 156107
+      "url": "web-bundle-1.10.0.json",
+      "sha256": "5840ab461d0a43d70aa74786b4cfd9445f37fdeb589d4da1801dcb55a5384a2d",
+      "size": 164192
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -23,8 +23,8 @@
         "Farah-IPTV-Android.apk.b64.part10",
         "Farah-IPTV-Android.apk.b64.part11"
       ],
-      "sha256": "e3a770ce0c7ea5703a1b2d00af1a2c315e2ded84550fb0966aa91db97c2d2229",
-      "size": 7528589
+      "sha256": "c22426e0f554362d803f13dd6713672faabbf1e1784b9cd5c57493ddbc865a35",
+      "size": 7464949
     }
   }
 }
