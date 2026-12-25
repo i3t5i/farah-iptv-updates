@@ -1,11 +1,11 @@
 {
-  "version": "1.4.5",
-  "notes": "إصلاح جلب حلقات المسلسلات: إعادة محاولة تلقائية بصمت عند رد فارغ أو رفض مؤقت، مع بدائل User-Agent وتجديد الجلسة، بدل رسالة ما لقينا حلقات.",
+  "version": "1.4.6",
+  "notes": "دعم الشاشات والتلفزيون: يظهر التطبيق على شاشة Android TV/Fire TV مع تنقّل بالريموت (الأسهم وEnter).",
   "packages": {
     "web": {
-      "url": "web-bundle-1.4.5.json",
-      "sha256": "d047b5a3920099afd6a2617022dc2e6e6f3d0947d9a52f95a1a5fcd4eb647d57",
-      "size": 102722
+      "url": "web-bundle-1.4.6.json",
+      "sha256": "b0305d3afc13096491e85aca4a32bde728699c60f984bf6f20ff04a78a879331",
+      "size": 104966
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -17,8 +17,8 @@
         "Farah-IPTV-Android.apk.b64.part4",
         "Farah-IPTV-Android.apk.b64.part5"
       ],
-      "sha256": "088da373b703e90ecc2ed561b54cba38c1dcbeca692356ba1ebb4d125f18e5da",
-      "size": 4021444
+      "sha256": "9589806bab9d1e3afd35e356f7245ea103f5f029ed6031bd17f6581cc163d23b",
+      "size": 4036524
     }
   }
 }
