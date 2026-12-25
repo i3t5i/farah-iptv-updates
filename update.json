@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
-  "notes": "1.6.0: مشغل mpv أصلي على ويندوز — تقديم وترجيع فوري وMKV. ملاحظة ويندوز: ثبّت ZIP الجديد مرة واحدة.",
+  "version": "1.6.1",
+  "notes": "1.6.1: الأسهم — يمين تقديم ويسار ترجيع (10 ثوانٍ افتراضياً) وفوق وتحت للصوت. ويندوز: ثبّت ZIP الجديد مرة واحدة.",
   "packages": {
     "web": {
-      "url": "web-bundle-1.6.0.json",
-      "sha256": "b47588cd7756426a86291d18e8291d39c9f3fd2a6efe22c9d6772164d449ade1",
-      "size": 123412
+      "url": "web-bundle-1.6.1.json",
+      "sha256": "f6ec9e1cd47f633a75560080e2b403149b9f3463c89e1d5f93d6fa76c221e83a",
+      "size": 124333
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -23,8 +23,8 @@
         "Farah-IPTV-Android.apk.b64.part10",
         "Farah-IPTV-Android.apk.b64.part11"
       ],
-      "sha256": "7266d84e98d8657b8a425c3c1c66c9266539d714c79ae982019f91a54786c797",
-      "size": 7449805
+      "sha256": "04c59dfabd20720b4e8d8f7842d79db40e82bfcd294a3e3d963ff14a713a3734",
+      "size": 7450409
     }
   }
 }
