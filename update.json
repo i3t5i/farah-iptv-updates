@@ -1,16 +1,25 @@
 {
-  "version": "1.4.1",
-  "notes": "تفعيل استضافة التحديثات على GitHub: التحديثات القادمة تصلك داخل التطبيق بدون تنزيل وفك ضغط.",
+  "version": "1.4.2",
+  "notes": "تفعيل التحديث داخل التطبيق للكمبيوتر والأندرويد عبر GitHub: التحديثات القادمة تصلك داخل التطبيق بدون تنزيل وفك ضغط.",
   "packages": {
     "web": {
-      "url": "web-bundle-1.4.1.json",
-      "sha256": "cf521df5555b24f8a4107ce1e940328b5c9f1ba643d05f91d814b780cfa4b9f8",
-      "size": 88586
+      "url": "web-bundle-1.4.2.json",
+      "sha256": "bbd390054a446a77d9476776af76f366e9cc9780cd25589dc130dbc396251551",
+      "size": 88800
     },
     "android": {
-      "url": "https://github.com/i3t5i/farah-iptv-updates/releases/latest/download/Farah-IPTV-Android.apk",
-      "sha256": "98daf6c8ec35ca6e91c417ee06b955fdfb57698d3251393939e9a56426ff328b",
-      "size": 4015151
+      "url": "Farah-IPTV-Android.apk.b64.part0",
+      "parts": [
+        "Farah-IPTV-Android.apk.b64.part0",
+        "Farah-IPTV-Android.apk.b64.part1",
+        "Farah-IPTV-Android.apk.b64.part2",
+        "Farah-IPTV-Android.apk.b64.part3",
+        "Farah-IPTV-Android.apk.b64.part4",
+        "Farah-IPTV-Android.apk.b64.part5",
+        "Farah-IPTV-Android.apk.b64.part6"
+      ],
+      "sha256": "48c7df12bf57a2f0be32b73edcd9f889e10cbe1c6bfc44b2cc9329350f78c1da",
+      "size": 4058594
     }
   }
 }
