@@ -1,11 +1,11 @@
 {
-  "version": "1.8.1",
-  "notes": "1.8.1: إصلاح بدء VLC (استعادة وحدات الواجهة وLua الرسمية كاملة) — مشغّل ممتاز داخل التطبيق يشغّل MKV، وخيار المشغّل في الإعدادات (تلقائي/‏VLC/الويب) مع رجوع تلقائي. ويندوز يحتاج تثبيت ZIP مرة واحدة.",
+  "version": "1.9.0",
+  "notes": "1.9.0: مشغّل ffmpeg جديد داخل التطبيق بدل VLC — MKV/HEVC بصورة داخل النافذة، تقديم فوري، ورجوع تلقائي خلال ثوانٍ إذا ما بدأ. ويندوز يحتاج تثبيت ZIP مرة واحدة.",
   "packages": {
     "web": {
-      "url": "web-bundle-1.8.1.json",
-      "sha256": "80d6ba8e0b504a47c17b460a0f49274ff1e50d3ec2554482901c25999a5faada",
-      "size": 151967
+      "url": "web-bundle-1.9.0.json",
+      "sha256": "515279c2f48b3653056cdb4694fcf9d9c652b9998fb29b80f2e1035fe1d9b986",
+      "size": 156107
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -23,8 +23,8 @@
         "Farah-IPTV-Android.apk.b64.part10",
         "Farah-IPTV-Android.apk.b64.part11"
       ],
-      "sha256": "9deab9fdd83cb2a222fd03fbbe4b570df3a8aa7053bda856b20d31cff1374c4c",
-      "size": 7462506
+      "sha256": "e3a770ce0c7ea5703a1b2d00af1a2c315e2ded84550fb0966aa91db97c2d2229",
+      "size": 7528589
     }
   }
 }
