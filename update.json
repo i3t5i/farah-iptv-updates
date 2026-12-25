@@ -1,11 +1,11 @@
 {
-  "version": "1.4.4",
-  "notes": "إعادة محاولة تلقائية عند الرفض المؤقت: التطبيق يعيد تجهيز التشغيل بصمت عدة مرات مع تجديد الجلسة، بدون ما تلغي وتضغط من جديد.",
+  "version": "1.4.5",
+  "notes": "إصلاح جلب حلقات المسلسلات: إعادة محاولة تلقائية بصمت عند رد فارغ أو رفض مؤقت، مع بدائل User-Agent وتجديد الجلسة، بدل رسالة ما لقينا حلقات.",
   "packages": {
     "web": {
-      "url": "web-bundle-1.4.4.json",
-      "sha256": "fbcf966b53c164a6de5c30cc975a05129f44a1282610cf0cff073aa2a7254271",
-      "size": 96350
+      "url": "web-bundle-1.4.5.json",
+      "sha256": "d047b5a3920099afd6a2617022dc2e6e6f3d0947d9a52f95a1a5fcd4eb647d57",
+      "size": 102722
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -17,8 +17,8 @@
         "Farah-IPTV-Android.apk.b64.part4",
         "Farah-IPTV-Android.apk.b64.part5"
       ],
-      "sha256": "47e0ee447694121319714483f64eb5c4578c7e2cff48d104bee7f14a9103d63e",
-      "size": 4019051
+      "sha256": "088da373b703e90ecc2ed561b54cba38c1dcbeca692356ba1ebb4d125f18e5da",
+      "size": 4021444
     }
   }
 }
