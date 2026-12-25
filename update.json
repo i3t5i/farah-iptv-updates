@@ -1,11 +1,11 @@
 {
-  "version": "1.4.2",
-  "notes": "تفعيل التحديث داخل التطبيق للكمبيوتر والأندرويد عبر GitHub: التحديثات القادمة تصلك داخل التطبيق بدون تنزيل وفك ضغط.",
+  "version": "1.4.3",
+  "notes": "إصلاح تشغيل المسلسلات: تجربة امتدادات الحلقة الصحيحة (mp4/mkv/ts) تلقائياً مثل الأفلام.",
   "packages": {
     "web": {
-      "url": "web-bundle-1.4.2.json",
-      "sha256": "bbd390054a446a77d9476776af76f366e9cc9780cd25589dc130dbc396251551",
-      "size": 88800
+      "url": "web-bundle-1.4.3.json",
+      "sha256": "2156870e882af01fb41b64bf8dbab0f9f7dd17e1186d669ec58b5c31d89a5a96",
+      "size": 89613
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -15,11 +15,10 @@
         "Farah-IPTV-Android.apk.b64.part2",
         "Farah-IPTV-Android.apk.b64.part3",
         "Farah-IPTV-Android.apk.b64.part4",
-        "Farah-IPTV-Android.apk.b64.part5",
-        "Farah-IPTV-Android.apk.b64.part6"
+        "Farah-IPTV-Android.apk.b64.part5"
       ],
-      "sha256": "48c7df12bf57a2f0be32b73edcd9f889e10cbe1c6bfc44b2cc9329350f78c1da",
-      "size": 4058594
+      "sha256": "b425701957ade0e9e9e36bba1e8caec20ca9773493702cf003e93269aa9bf941",
+      "size": 4016723
     }
   }
 }
