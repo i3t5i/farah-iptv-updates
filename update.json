@@ -1,11 +1,11 @@
 {
-  "version": "1.4.3",
-  "notes": "إصلاح تشغيل المسلسلات: تجربة امتدادات الحلقة الصحيحة (mp4/mkv/ts) تلقائياً مثل الأفلام.",
+  "version": "1.4.4",
+  "notes": "إعادة محاولة تلقائية عند الرفض المؤقت: التطبيق يعيد تجهيز التشغيل بصمت عدة مرات مع تجديد الجلسة، بدون ما تلغي وتضغط من جديد.",
   "packages": {
     "web": {
-      "url": "web-bundle-1.4.3.json",
-      "sha256": "2156870e882af01fb41b64bf8dbab0f9f7dd17e1186d669ec58b5c31d89a5a96",
-      "size": 89613
+      "url": "web-bundle-1.4.4.json",
+      "sha256": "fbcf966b53c164a6de5c30cc975a05129f44a1282610cf0cff073aa2a7254271",
+      "size": 96350
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -17,8 +17,8 @@
         "Farah-IPTV-Android.apk.b64.part4",
         "Farah-IPTV-Android.apk.b64.part5"
       ],
-      "sha256": "b425701957ade0e9e9e36bba1e8caec20ca9773493702cf003e93269aa9bf941",
-      "size": 4016723
+      "sha256": "47e0ee447694121319714483f64eb5c4578c7e2cff48d104bee7f14a9103d63e",
+      "size": 4019051
     }
   }
 }
