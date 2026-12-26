@@ -1,11 +1,11 @@
 {
-  "version": "1.10.0",
-  "notes": "رجعنا مشغّل mpv الأصلي بنافذته المستقلة على ويندوز — MKV وتقديم فوري وأسهم وحلقة تالية وعدّاد. ويندوز يحتاج تثبيت ZIP مرة واحدة.",
+  "version": "1.11.0",
+  "notes": "مشغل ويب ستاندر داخل التطبيق على أندرويد، عناصر التحكم تختفي بعد 5 ثوانٍ وتظهر باللمس",
   "packages": {
     "web": {
-      "url": "web-bundle-1.10.0.json",
-      "sha256": "5840ab461d0a43d70aa74786b4cfd9445f37fdeb589d4da1801dcb55a5384a2d",
-      "size": 164192
+      "url": "web-bundle-1.11.0.json",
+      "sha256": "5a4dd836c3395b83269c6c403d3e169fd787fa3b17fba92184c3e0ced3b29fc0",
+      "size": 164700
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -23,8 +23,8 @@
         "Farah-IPTV-Android.apk.b64.part10",
         "Farah-IPTV-Android.apk.b64.part11"
       ],
-      "sha256": "c22426e0f554362d803f13dd6713672faabbf1e1784b9cd5c57493ddbc865a35",
-      "size": 7464949
+      "sha256": "f46b3d5e837864af699c8d906369859214f3dcbefa8c94e75fd5401f19e525e9",
+      "size": 7465290
     }
   }
 }
