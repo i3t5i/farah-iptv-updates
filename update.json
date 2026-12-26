@@ -1,11 +1,11 @@
 {
-  "version": "1.11.0",
-  "notes": "مشغل ويب ستاندر داخل التطبيق على أندرويد، عناصر التحكم تختفي بعد 5 ثوانٍ وتظهر باللمس",
+  "version": "1.12.0",
+  "notes": "تشغيل MKV بمشغل مدمج داخل نفس الواجهة مع تحكم يختفي بعد 5 ثوانٍ",
   "packages": {
     "web": {
-      "url": "web-bundle-1.11.0.json",
-      "sha256": "5a4dd836c3395b83269c6c403d3e169fd787fa3b17fba92184c3e0ced3b29fc0",
-      "size": 164700
+      "url": "web-bundle-1.12.0.json",
+      "sha256": "7a2dd3afec0b254df71380675d5211c86925d2fcc17ae8a5d09c0ba8e249534a",
+      "size": 170127
     },
     "android": {
       "url": "Farah-IPTV-Android.apk.b64.part0",
@@ -23,8 +23,8 @@
         "Farah-IPTV-Android.apk.b64.part10",
         "Farah-IPTV-Android.apk.b64.part11"
       ],
-      "sha256": "f46b3d5e837864af699c8d906369859214f3dcbefa8c94e75fd5401f19e525e9",
-      "size": 7465290
+      "sha256": "f9a0376e7ba333c7c2a1d98badeb97b17e6054ecb3c87e1f2f0797f403213756",
+      "size": 7470440
     }
   }
 }
